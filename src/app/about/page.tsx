@@ -43,7 +43,7 @@ import { TbTerminal2 } from "react-icons/tb";
 const CONTACT_LINKS = [
   {
     name: "Email",
-    content: "farazpatwegar75@gmail",
+    content: "farazpatwegar@gmail.com",
     href: "mailto:farazpatwegar@gmail.com",
     icon: <FaEnvelope height={"50px"} />,
   },
@@ -56,13 +56,13 @@ const CONTACT_LINKS = [
   {
     name: "LinkedIn",
     href: "https://www.linkedin.com/in/faraz-patwegar/",
-    content: "/patwegar-faraz",
+    content: "/faraz-patwegar",
     icon: <FaLinkedin height={"50px"} />,
   },
   {
     name: "GitHub",
     href: "https://github.com/farazpatwegar",
-    content: "/naresh-khatri",
+    content: "/farazpatwegar",
     icon: <FaGithub height={"50px"} />,
   },
 ];
@@ -251,9 +251,9 @@ function Page() {
                 />
               </div>
               <div className="flex flex-col gap-3 lg:items-center ml-10 md:ml-20 lg:ml-0">
-                <p className="text-center text-xl">Naresh Khatri</p>
+                <p className="text-center text-xl">Faraz Patwegar</p>
                 <div className="text-xs bg-zinc-700 w-fit px-3 py-1 rounded-full">
-                  Web Developer
+                  Mobile &amp; Full-Stack Developer
                 </div>
               </div>
             </div>
@@ -287,15 +287,14 @@ function Page() {
           >
             <h1 className="text-3xl mb-10 lg:md-20">About me</h1>
             <p className="mb-10 text-roboto">
-              Hey there! I&apos;m Faraz , a Comp. Sci. Engineer with 1.5 year experience in Devlopment, DevOps and 
-              Database management with hands-on experience in deploying & automating workflows, and 
-              collaborating with foreign clients. Strong analytical skills,effective communication,
-              and a team-oriented approach to driving process improvements and delivering results.
+              Hey there! I&apos;m Faraz, a mobile and full-stack developer. I build React Native
+              (Expo) apps and Laravel web platforms, and I&apos;ve shipped production work on both,
+              in enterprise teams that coordinate between onsite and offshore members.
             </p>
             <p className="mb-10">
-              When I&apos;m not coding, you can find me [Your
-              Interests/Hobbies], exploring new technologies, or sipping coffee
-              while brainstorming my next project.
+              Outside of work I tinker with Linux: I build my own distributions
+              (KernelX OS and Developer OS) and like exploring new technologies
+              and quick hacks.
             </p>
             <h1 className="text-3xl mb-10 lg:md-20">Stuff I use</h1>
             <div className="mb-5">

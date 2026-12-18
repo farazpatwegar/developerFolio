@@ -76,7 +76,7 @@ const HeroSection = () => {
                       "cursor-default font-display sm:text-xl md:text-xl whitespace-nowrap bg-clip-text "
                     )}
                   >
-                    Software Developer
+                    Mobile &amp; Full-Stack Developer
                   </p>
                 </BlurIn>
               </div>
